@@ -1,0 +1,69 @@
+{
+  "session_id": "20260523_172543",
+  "participant_id": "P001",
+  "age": null,
+  "gender": null,
+  "start_time": "2026-05-23T17:25:43.575656",
+  "end_time": "2026-05-23T17:32:06.436236",
+  "turns": [
+    {
+      "timestamp": "2026-05-23T17:26:25.994629",
+      "speaker": "agent",
+      "text": "How have you been feeling lately \u2014 emotionally, mentally, day to day?",
+      "strategy": "probe_mood"
+    },
+    {
+      "timestamp": "2026-05-23T17:27:20.730921",
+      "speaker": "agent",
+      "text": "Have you been feeling sad, empty, or hopeless lately?",
+      "strategy": "probe_sleep"
+    },
+    {
+      "timestamp": "2026-05-23T17:27:59.693346",
+      "speaker": "agent",
+      "text": "How has your sleep been recently?",
+      "strategy": "probe_energy"
+    },
+    {
+      "timestamp": "2026-05-23T17:28:37.562296",
+      "speaker": "agent",
+      "text": "How are your energy levels day to day?",
+      "strategy": "probe_anhedonia"
+    },
+    {
+      "timestamp": "2026-05-23T17:29:22.811260",
+      "speaker": "agent",
+      "text": "Are there things you used to enjoy that you no longer feel interested in?",
+      "strategy": "probe_concentration"
+    },
+    {
+      "timestamp": "2026-05-23T17:30:01.987776",
+      "speaker": "agent",
+      "text": "Have you been finding it hard to focus or concentrate?",
+      "strategy": "probe_social"
+    },
+    {
+      "timestamp": "2026-05-23T17:30:43.488143",
+      "speaker": "agent",
+      "text": "Have you been spending time with people you care about?",
+      "strategy": "probe_worthlessness"
+    },
+    {
+      "timestamp": "2026-05-23T17:31:19.763533",
+      "speaker": "agent",
+      "text": "Have you been having thoughts of feeling worthless or like a burden?",
+      "strategy": "probe_energy"
+    },
+    {
+      "timestamp": "2026-05-23T17:31:58.929344",
+      "speaker": "agent",
+      "text": "Do you feel tired or low on energy most of the time?",
+      "strategy": "probe_energy"
+    }
+  ],
+  "phq9_score": 15.2,
+  "depression_label": "Depressed",
+  "dialogue_strategy": [],
+  "audio_path": null,
+  "video_path": null
+}

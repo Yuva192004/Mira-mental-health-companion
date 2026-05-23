@@ -1,0 +1,40 @@
+# Core
+torch
+torchvision
+torchaudio
+numpy
+pandas
+scikit-learn
+
+# Speech
+openai-whisper
+librosa
+soundfile
+transformers
+datasets
+
+# NLP
+transformers
+sentencepiece
+
+# Vision
+opencv-python
+mediapipe
+Pillow
+
+# Audio embeddings
+speechbrain
+
+# XAI
+shap
+grad-cam
+
+# Interface
+gradio
+streamlit
+
+# Utilities
+tqdm
+matplotlib
+seaborn
+jupyter

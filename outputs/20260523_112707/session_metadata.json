@@ -1,0 +1,27 @@
+{
+  "session_id": "20260523_112707",
+  "participant_id": "P001",
+  "age": 25,
+  "gender": "M",
+  "start_time": "2026-05-23T11:27:07.967297",
+  "end_time": "2026-05-23T11:27:18.078849",
+  "turns": [
+    {
+      "timestamp": "2026-05-23T11:27:18.078849",
+      "speaker": "agent",
+      "text": "How have you been feeling this week?",
+      "strategy": "open_probe"
+    },
+    {
+      "timestamp": "2026-05-23T11:27:18.078849",
+      "speaker": "participant",
+      "text": "Not great, I have been feeling very tired.",
+      "strategy": null
+    }
+  ],
+  "phq9_score": null,
+  "depression_label": null,
+  "dialogue_strategy": [],
+  "audio_path": "outputs\\20260523_112707\\audio.wav",
+  "video_path": "outputs\\20260523_112707\\video.avi"
+}

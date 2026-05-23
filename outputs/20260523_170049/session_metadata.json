@@ -1,0 +1,27 @@
+{
+  "session_id": "20260523_170049",
+  "participant_id": "P001",
+  "age": null,
+  "gender": null,
+  "start_time": "2026-05-23T17:00:49.458088",
+  "end_time": "2026-05-23T17:02:18.190175",
+  "turns": [
+    {
+      "timestamp": "2026-05-23T17:01:34.832194",
+      "speaker": "agent",
+      "text": "Hello. I am here to have a conversation with you today. How have you been feeling lately?",
+      "strategy": "probe_mood"
+    },
+    {
+      "timestamp": "2026-05-23T17:01:59.551083",
+      "speaker": "agent",
+      "text": "Hello. I am here to have a conversation with you today. How have you been feeling lately?",
+      "strategy": "probe_sleep"
+    }
+  ],
+  "phq9_score": 13.6,
+  "depression_label": "Depressed",
+  "dialogue_strategy": [],
+  "audio_path": null,
+  "video_path": null
+}
